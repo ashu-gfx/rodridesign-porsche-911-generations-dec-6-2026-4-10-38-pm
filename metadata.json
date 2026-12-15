@@ -1,0 +1,6 @@
+{
+  "name": "RODRIDESIGN — Porsche 911 Generations",
+  "description": "Interactive 3D Porsche 911 heritage showcase featuring GSAP drive transitions and Three.js models from the 1964 F Series through the 996.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
